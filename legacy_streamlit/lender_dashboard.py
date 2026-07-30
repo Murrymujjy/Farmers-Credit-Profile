@@ -49,7 +49,7 @@ def render():
                 st.error(f"❌ Missing required columns: {', '.join(missing)}")
                 return
 
-            model = joblib.load("models_logistic_regression_model.pkl")
+            model = joblib.load("../backend/app/models/models_logistic_regression_model.pkl")
             predictions = model.predict(df)
             probabilities = model.predict_proba(df)[:, 1]
 

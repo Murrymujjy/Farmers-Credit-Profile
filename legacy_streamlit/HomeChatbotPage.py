@@ -4,7 +4,7 @@ import numpy as np
 import re
 
 def render():  # 👈 THIS IS THE FIX
-    model = joblib.load("models_logistic_regression_model.pkl")
+    model = joblib.load("../backend/app/models/models_logistic_regression_model.pkl")
 
     st.title("🤖 AI Chatbot for Farmer Credit Scoring")
 
