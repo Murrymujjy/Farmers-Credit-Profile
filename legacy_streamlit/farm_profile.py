@@ -7,8 +7,8 @@ from streamlit_extras.badges import badge
 def render():
     # Load models
     models = {
-        "Logistic Regression": joblib.load("models_logistic_regression_model.pkl"),
-        "Decision Tree": joblib.load("models_decision_tree_model.pkl")
+        "Logistic Regression": joblib.load("../backend/app/models/models_logistic_regression_model.pkl"),
+        "Decision Tree": joblib.load("../backend/app/models/models_decision_tree_model.pkl")
     }
 
     st.set_page_config(page_title="Farmer Credit Scoring", page_icon="🌾", layout="centered")
